@@ -46,7 +46,7 @@ No. The bands are first named, second or third, and fourth or later, and their c
 
 ## Why six reporting rules?
 
-The four rules in the overview are a subset of the six. See [Reporting Rules](Reporting-rules-v01).
+The four rules in the overview are a subset of the six. See [Reporting Rules v0.1](Reporting-rules-v01).
 
 ## What should you do with a low rate?
 
