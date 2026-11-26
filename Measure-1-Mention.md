@@ -14,7 +14,7 @@ Name matching on a fixed lexicon misses synonyms and abbreviations and can give 
 
 ## Mention Records Presence, Not Tone
 
-RSVP version 0.1 does not measure sentiment. [Kumar (2026](https://arxiv.org/abs/2606.20065)) reports that sentiment is noisier than mention, with a flip rate of 45.5% in that cohort, mixing real variation and classifier noise.
+RSVP 0.1.1 does not measure sentiment. [Kumar (2026](https://arxiv.org/abs/2606.20065)) reports that sentiment is noisier than mention, with a flip rate of 45.5% in that cohort, mixing real variation and classifier noise.
 
 A mention also does not say the brand was recommended, ranked first or used as evidence. [Position](Measure-3-Position) and [Citation](Measure-2-Citation) answer those separately. [Martinez (2026b](https://arxiv.org/abs/2609.06811)) makes the general point that retrieval, citation and brand mention must be measured separately, and that mentions need their own detection rule.
 
