@@ -1,28 +1,30 @@
 # Changelog
 
-RSVP follows a content-versioning policy. Version numbers track changes to the documented content: measures, definitions, reporting rules and pages. Copy edits and layout changes do not bump the version.
+RSVP has one version number, MAJOR.MINOR.PATCH, for the method, the kit and the docs. The [kit changelog](https://github.com/tanmaypatange/rsvp/blob/main/CHANGELOG.md) lists the same releases.
 
 ## Versioning Policy
 
 | **Bump** | **When** | **Example** |
 |---|---|---|
 | MAJOR | A measure is renamed or removed, or a reporting rule changes so that old reports are not comparable | The visibility rate is redefined |
-| MINOR | A new measure, a new guide page or a new report format | A new measure page is added |
-| PATCH | A substantive section added to an existing page | A new section on edge cases |
+| MINOR | A counting or reporting rule changes, or a new measure or report format is added | A new measure page is added |
+| PATCH | Pages, checks or fixes are added without changing a definition or a rule | A new section on edge cases |
 
-A change that alters a definition or a rule raises the minor number. A wording or correction change does not, and it is recorded under the same version with its date.
+A wording or correction change does not raise the number and is recorded under the same version with its date.
 
-## v0.1: November 26, 2026
+## 0.1.1: November 27, 2026
 
-Headline: first documented draft of RSVP.
+Headline: the first release, a pre-release. RSVP is a work in progress.
 
 ### Added
 
 - **Getting Started.** What is RSVP?, RSVP vs Single Checks and Share of Voice, Why Do AI Answers Vary?, How Does RSVP Work?, Quickstart, Install and Run the Kit, Inputs, Prompt List and Intent, Engines and Location, Runs and Sample Size, Reading Results, Limitations, FAQ.
 - **The RSVP Framework.** Overview and seven numbered measures: Mention, Citation, Position, Visibility Rate, Confidence Bands, Share of Voice, Run Spread.
-- **Specifications.** Reporting Rules v0.1 (draft).
+- **Specifications.** Reporting Rules (draft).
 - **Reports.** Sample report.
-- **About. Credits and References.**
+- **Roadmap.** The current stage, Phase 0: Foundation, and the planned phases after it, with no dates.
+- **About.** Credits and References.
+- **Status line.** The home page and the repository README say RSVP is a work in progress.
 
 ### Method Decisions Recorded
 
@@ -37,10 +39,6 @@ Headline: first documented draft of RSVP.
 - The visibility rate with bounds
 - Six reporting rules
 
-### Why This Is the First Version
-
-This is the first documented draft, so there is no earlier version to bump from. The next change that adds a measure or a report format will be a MINOR bump.
-
 Previous: [Credits and references](Credits-and-references)
 
-Last updated: November 26, 2026
+Last updated: November 27, 2026
