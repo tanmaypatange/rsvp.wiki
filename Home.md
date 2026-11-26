@@ -2,7 +2,7 @@
 
 **An open framework for measuring how visible a brand is in AI answers.**
 
-> **Status: work in progress.** RSVP is at version 0.1.1, in Phase 0 (Foundation). Phases 1 to 4 are planned, with no dates. See the [Roadmap](Roadmap) for what is planned.
+> **Status: work in progress.** RSVP is at v0.1, in Phase 0 (Foundation). Phases 1 to 4 are planned, with no dates. See the [Roadmap](Roadmap) for what is planned.
 
 ## About RSVP
 
@@ -57,7 +57,7 @@ A single check records one draw from a noisy process. If the brand appears, the 
 
 ## Roadmap
 
-RSVP is a work in progress. It is at version 0.1.1, in **Phase 0: Foundation**. Phases 1 to 4 are planned, with no dates: Phase 1: Reach, Phase 2: Depth, Phase 3: Over time and Phase 4: Exploring. See the [Roadmap](Roadmap) for each phase.
+RSVP is a work in progress. It is at v0.1, in **Phase 0: Foundation**. Phases 1 to 4 are planned, with no dates: Phase 1: Reach, Phase 2: Depth, Phase 3: Over time and Phase 4: Exploring. See the [Roadmap](Roadmap) for each phase.
 
 ## Start Here
 
@@ -100,7 +100,7 @@ RSVP is a work in progress. It is at version 0.1.1, in **Phase 0: Foundation**. 
 
 ### Reference
 
-- [RSVP Reporting Rules: Draft Specification](Reporting-rules-v01)
+- [RSVP Reporting Rules v0.1: Draft Specification](Reporting-rules-v01)
 - [RSVP report: Tidewater Ledger](Sample-report)
 
 ### About
