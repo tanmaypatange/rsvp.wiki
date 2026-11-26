@@ -31,8 +31,9 @@
 
 **Reference**
 
-- [Reporting rules v01](Reporting-rules-v01)
+- [Reporting rules](Reporting-rules-v01)
 - [Sample report](Sample-report)
+- [Roadmap](Roadmap)
 - [Credits and references](Credits-and-references)
 - [Docs changelog](Docs-changelog)
 
