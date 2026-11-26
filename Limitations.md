@@ -56,7 +56,7 @@ Two ChatGPT sessions in one study fell back to another model after 14 and 16 run
 
 ## Where is RSVP today and what is next?
 
-RSVP is a work in progress, and the current release is 0.1.1, a pre-release. The method is documented, the kit runs end to end on a fictional example, and no measurement of a real brand has been published under 0.1.1. The [Roadmap](Roadmap) lists what is planned, in phases: more engines and an easier run, then a band for share of voice, source-level citations and a tone and accuracy measure, then trends and alerts. None has a date.
+RSVP is a work in progress. It is at version 0.1.1, in Phase 0 (Foundation). The method is documented, the kit runs end to end on a fictional example, and no measurement of a real brand has been published under 0.1.1. The [Roadmap](Roadmap) lists what is planned, in phases: more engines and an easier run, then a band for share of voice, source-level citations and a tone and accuracy measure, then trends and alerts. None has a date.
 
 Previous: [Reading results](Reading-results) | Next: [FAQ](FAQ)
 
