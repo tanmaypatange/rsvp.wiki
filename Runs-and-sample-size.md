@@ -66,7 +66,7 @@ Answers drift. [Schulte et al. (2026](https://arxiv.org/abs/2604.07585)) found d
 
 Each run is an API call. Cost grows with prompts times engines times runs times locations. Treat a first measurement as a pilot, and say so in the report.
 
-See also: [Confidence bands](Measure-5-Confidence-bands), [Run spread](Measure-7-Run-spread), [Reporting Rules](Reporting-rules-v01).
+See also: [Confidence bands](Measure-5-Confidence-bands), [Run spread](Measure-7-Run-spread), [Reporting Rules v0.1](Reporting-rules-v01).
 
 Previous: [Engines and location](Engines-and-location) | Next: [Reading results](Reading-results)
 
