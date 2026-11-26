@@ -50,7 +50,7 @@ Each measurement gets a folder under measurements/ named by its measurement ID. 
 
 The tests cover every counting and reporting rule the kit implements and an end-to-end dry run that must reproduce the sample report exactly.
 
-See also: [Quickstart](Quickstart), [Inputs](Inputs), [Sample report](Sample-report), [Reporting Rules](Reporting-rules-v01).
+See also: [Quickstart](Quickstart), [Inputs](Inputs), [Sample report](Sample-report), [Reporting Rules v0.1](Reporting-rules-v01).
 
 Previous: [Quickstart](Quickstart) | Next: [Inputs](Inputs)
 
