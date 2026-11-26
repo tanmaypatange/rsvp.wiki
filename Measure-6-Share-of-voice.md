@@ -46,7 +46,7 @@ Write the denominator as the number of brand mentions counted, and give the prom
 
 ### 5. Give Counts, Not a Band
 
-There is no band for share of voice in 0.1.1. Mentions within one run are not independent trials, so a plain Wilson band would mislead. Give the counts and call the figure descriptive. A prompt-clustered bootstrap is the planned next step.
+There is no band for share of voice in v0.1. Mentions within one run are not independent trials, so a plain Wilson band would mislead. Give the counts and call the figure descriptive. A prompt-clustered bootstrap is the planned next step.
 
 ### 6. Do Not Call Any Figure a Score Without Its Details
 
