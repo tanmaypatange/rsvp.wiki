@@ -2,7 +2,7 @@
 
 **An open framework for measuring how visible a brand is in AI answers.**
 
-> **Status: work in progress.** RSVP is under active development. The current release is 0.1.1, a pre-release, and the current stage is Phase 0: Foundation. See the [Roadmap](Roadmap) for what is planned.
+> **Status: work in progress.** RSVP is at version 0.1.1, in Phase 0 (Foundation). Phases 1 to 4 are planned, with no dates. See the [Roadmap](Roadmap) for what is planned.
 
 ## About RSVP
 
@@ -57,7 +57,7 @@ A single check records one draw from a noisy process. If the brand appears, the 
 
 ## Roadmap
 
-RSVP is a work in progress. The current release is 0.1.1, a pre-release, and the current stage is **Phase 0: Foundation**. Next come Phase 1: Reach, Phase 2: Depth, Phase 3: Over time and Phase 4: Exploring. All of them are planned, and none has a date. See the [Roadmap](Roadmap) for each phase.
+RSVP is a work in progress. It is at version 0.1.1, in **Phase 0: Foundation**. Phases 1 to 4 are planned, with no dates: Phase 1: Reach, Phase 2: Depth, Phase 3: Over time and Phase 4: Exploring. See the [Roadmap](Roadmap) for each phase.
 
 ## Start Here
 
