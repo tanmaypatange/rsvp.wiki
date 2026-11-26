@@ -75,6 +75,6 @@ These sample values are not comparable with the 0.33 to 0.48 within-24-hour over
 - Spread is stated in words in the report
 - Wide spread leads to more runs before any action
 
-Previous: [6. Share of voice](Measure-6-Share-of-voice) | Next: [Reporting rules v0.1](Reporting-rules-v01)
+Previous: [6. Share of voice](Measure-6-Share-of-voice) | Next: [Reporting rules](Reporting-rules-v01)
 
 Last updated: November 26, 2026
