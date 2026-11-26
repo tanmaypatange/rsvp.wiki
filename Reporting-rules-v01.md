@@ -1,4 +1,4 @@
-# RSVP Reporting Rules: Draft Specification
+# RSVP Reporting Rules v0.1: Draft Specification
 
 **Status: draft.**
 
