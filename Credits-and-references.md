@@ -21,6 +21,6 @@ The studies named in these pages, with a link to each.
 - Zhu, Chang (2026). The End of Rented Discovery: How AI Search Redistributes Power Between Hotels and Intermediaries. [arXiv:2603.20062](https://arxiv.org/abs/2603.20062)
 - Żatuchin, Dzemesjuk (2026). Demand-Side Measurement for Generative Engine Optimization: Constructing and Validating a Million-Persona, Intent-Annotated Buyer Corpus. [arXiv:2608.30023](https://arxiv.org/abs/2608.30023)
 
-Previous: [Sample report](Sample-report) | Next: [Docs changelog](Docs-changelog)
+Previous: [Roadmap](Roadmap) | Next: [Docs changelog](Docs-changelog)
 
-Last updated: November 26, 2026
+Last updated: November 27, 2026
