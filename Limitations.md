@@ -52,14 +52,12 @@ Two ChatGPT sessions in one study fell back to another model after 14 and 16 run
 - What any person sees. RSVP samples the engine under stated conditions.
 - Business impact. Clicks, visits and sales are outside the method.
 - Whether a mention is paid. The kit leaves out blocks an adapter marks as sponsored, but the bundled adapters mark none, so a paid block inside the answer text counts as an ordinary mention.
-- Sentiment or accuracy. Version 0.1 measures presence and order, and does not judge tone or check claims.
+- Sentiment or accuracy. RSVP 0.1.1 measures presence and order, and does not judge tone or check claims.
 
 ## Where is RSVP today and what is next?
 
-RSVP is at an early stage. The method is documented, and no measurement of a real brand has been published under v0.1. The next step is a small automated workflow that builds the prompt list from buyer intents, loops over every combination of prompt, engine and run number through each engine's API, counts mentions and citations, and writes the one-page report.
-
-Planned improvements, in order: a prompt-clustered bootstrap band, a band for share of voice, a tone and accuracy measure validated on a human-coded sample, and more declared locations for local prompts. None has a date.
+RSVP is a work in progress, and the current release is 0.1.1, a pre-release. The method is documented, the kit runs end to end on a fictional example, and no measurement of a real brand has been published under 0.1.1. The [Roadmap](Roadmap) lists what is planned, in phases: more engines and an easier run, then a band for share of voice, source-level citations and a tone and accuracy measure, then trends and alerts. None has a date.
 
 Previous: [Reading results](Reading-results) | Next: [FAQ](FAQ)
 
-Last updated: November 26, 2026
+Last updated: November 27, 2026
