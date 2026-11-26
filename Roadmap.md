@@ -1,10 +1,10 @@
 # Roadmap
 
-> **Status: work in progress.** RSVP is under active development and the current release is 0.1.1, a pre-release. Every phase after Phase 0 is planned. None has a date, and the order inside a phase is not a promise.
+> **Status: work in progress.** RSVP is at version 0.1.1, in Phase 0 (Foundation). Phases 1 to 4 are planned, with no dates.
 
-## Phase 0: Foundation (current stage)
+## Phase 0: Foundation (current)
 
-Phase 0 is done and is where RSVP stands today. Release 0.1.1 is the first release, the measurement core working end to end on a fictional example. RSVP has one version number, 0.1.1, for the method, the kit and the docs.
+RSVP is at version 0.1.1, in Phase 0. The foundation is in place: the measurement core works end to end on a fictional example. RSVP has one version number, 0.1.1, for the method, the kit and the docs.
 
 | **Area** | **Where it stands today** |
 |---|---|
