@@ -1,18 +1,18 @@
 # Roadmap
 
-> **Status: work in progress.** RSVP is at version 0.1.1, in Phase 0 (Foundation). Phases 1 to 4 are planned, with no dates.
+> **Status: work in progress.** RSVP is at v0.1, in Phase 0 (Foundation). Phases 1 to 4 are planned, with no dates.
 
 ## Phase 0: Foundation (current)
 
-RSVP is at version 0.1.1, in Phase 0. The foundation is in place: the measurement core works end to end on a fictional example. RSVP has one version number, 0.1.1, for the method, the kit and the docs.
+RSVP is at v0.1, in Phase 0. The foundation is in place: the measurement core works end to end on a fictional example. The kit that runs it has its own release number, kit release 0.1.1.
 
 | **Area** | **Where it stands today** |
 |---|---|
-| Method | RSVP 0.1.1 documents seven measures and six reporting rules. |
-| Kit | The kit validates a config, runs the daily plan, counts and codes mentions and citations, writes the report and keeps an append-only run log. It also has a dry run on fictional data, a second-analyst recode sample with agreement, and a change list for coding corrections. It uses only the Python standard library. |
+| Method | RSVP v0.1 documents seven measures and six reporting rules. |
+| Kit | The kit, release 0.1.1, validates a config, runs the daily plan, counts and codes mentions and citations, writes the report and keeps an append-only run log. It also has a dry run on fictional data, a second-analyst recode sample with agreement, and a change list for coding corrections. It uses only the Python standard library. |
 | Engines | Adapters for the OpenAI Responses API and Perplexity, plus a fake engine for tests. Two modes of one product count as two engines. Location is declared, by an engine setting or a sentence added to the prompt. |
 | Reports | A Markdown report: visibility, mention and citation rates with 95% Wilson bands, share of voice as counts with its denominator, and run spread. |
-| Real-brand results | None published yet under 0.1.1. The sample report uses a fictional brand. |
+| Real-brand results | None published yet under v0.1. The sample report uses a fictional brand. |
 
 ## How the roadmap is organized
 
@@ -28,7 +28,7 @@ One test decides where an item belongs. If it changes how a measurement is taken
 
 | **Phase** | **Theme** | **Main track** |
 |---|---|---|
-| Phase 0: Foundation (current, 0.1.1) | Method, kit, two live engine adapters and a fake one, run log, reports, recode and agreement tools | RSVP method and kit |
+| Phase 0: Foundation (current) | Method, kit, two live engine adapters and a fake one, run log, reports, recode and agreement tools | RSVP method and kit |
 | Phase 1: Reach | More engines, richer locations, an easier run | RSVP method and kit |
 | Phase 2: Depth | Bands for more numbers, source-level citations, tone and accuracy | RSVP method and kit |
 | Phase 3: Over time | Scheduler, history, alerts, dashboard, export | Kit and tools on top |
