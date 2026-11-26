@@ -16,7 +16,7 @@ The visibility studies that report intervals use 95% levels. [Chen and Koudas (2
 
 ## What the Band Does Not Cover
 
-- Run dependence. The calculation treats every run as an independent trial. Runs of different prompts share a brand and a market, so the pooled band is a little too narrow. [Martinez (2026a](https://arxiv.org/abs/2607.14035)) warns that treating all generations as independent understates uncertainty and recommends a cluster bootstrap. RSVP v0.1 states this limit in every report.
+- Run dependence. The calculation treats every run as an independent trial. Runs of different prompts share a brand and a market, so the pooled band is a little too narrow. [Martinez (2026a](https://arxiv.org/abs/2607.14035)) warns that treating all generations as independent understates uncertainty and recommends a cluster bootstrap. RSVP 0.1.1 states this limit in every report.
 - The prompt list. The band describes the stated list. [Tannenbaum (2026](https://arxiv.org/abs/2609.22655)) says the same of its intervals: they describe the benchmark only.
 - Drift. A band from five days of runs says nothing about next month.
 
