@@ -1,6 +1,6 @@
 # Changelog
 
-RSVP has one version number, MAJOR.MINOR.PATCH, for the method, the kit and the docs. The [kit changelog](https://github.com/tanmaypatange/rsvp/blob/main/CHANGELOG.md) lists the same releases.
+RSVP has one version number, MAJOR.MINOR.PATCH, for the method, the kit and the docs. The [kit changelog](https://github.com/tanmaypatange/rsvp/blob/main/CHANGELOG.md) lists the same versions.
 
 ## Versioning Policy
 
@@ -14,7 +14,7 @@ A wording or correction change does not raise the number and is recorded under t
 
 ## 0.1.1: November 27, 2026
 
-Headline: the first release, a pre-release. RSVP is a work in progress.
+Headline: RSVP 0.1.1, Phase 0 (Foundation). RSVP is a work in progress.
 
 ### Added
 
@@ -22,7 +22,7 @@ Headline: the first release, a pre-release. RSVP is a work in progress.
 - **The RSVP Framework.** Overview and seven numbered measures: Mention, Citation, Position, Visibility Rate, Confidence Bands, Share of Voice, Run Spread.
 - **Specifications.** Reporting Rules (draft).
 - **Reports.** Sample report.
-- **Roadmap.** The current stage, Phase 0: Foundation, and the planned phases after it, with no dates.
+- **Roadmap.** The current phase, Phase 0: Foundation, and the planned phases after it, with no dates.
 - **About.** Credits and References.
 - **Status line.** The home page and the repository README say RSVP is a work in progress.
 
