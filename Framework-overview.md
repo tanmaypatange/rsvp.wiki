@@ -59,6 +59,6 @@ From the kit's sample report: the made-up brand Tidewater Ledger on three made-u
 
 ## Status and next steps
 
-RSVP is at version 0.1.1, in Phase 0 (Foundation), and it is a work in progress. The framework is documented, and the kit runs the whole workflow: it loops over every combination of prompt, engine and run number through each engine's API, counts mentions and citations, and writes the report. Planned work is on the [Roadmap](Roadmap).
+RSVP is at v0.1, in Phase 0 (Foundation), and it is a work in progress. The framework is documented, and the kit runs the whole workflow: it loops over every combination of prompt, engine and run number through each engine's API, counts mentions and citations, and writes the report. Planned work is on the [Roadmap](Roadmap).
 
 Previous: [FAQ](FAQ) | Next: [1. Mention](Measure-1-Mention)
