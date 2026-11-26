@@ -101,4 +101,6 @@ A single check records one draw from a noisy process. If the brand appears, the 
 - [Credits and References](Credits-and-references)
 - [Docs changelog](Docs-changelog)
 
+Next: [What is RSVP?](What-is-RSVP)
+
 Last updated: November 26, 2026
