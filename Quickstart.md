@@ -70,7 +70,7 @@ Read the result in a fixed order: inputs, band, engine, intent, citation, positi
 
 **Tidewater Ledger example.** Engine C is above Engine A and Engine B on visibility, 71% against 28% and 27%, and the bands do not overlap. Engine A and Engine B overlap, so no difference is shown. The whole report is in the sample files.
 
-Read the [Inputs](Inputs) page for each input in detail, then the [Reporting Rules](Reporting-rules-v01) page.
+Read the [Inputs](Inputs) page for each input in detail, then the [Reporting Rules v0.1](Reporting-rules-v01) page.
 
 Previous: [How does RSVP work?](How-RSVP-works) | Next: [Install and run the kit](Install-and-run-the-kit)
 
